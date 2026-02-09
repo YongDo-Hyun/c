@@ -17,6 +17,8 @@ build/
 *.vcxproj
 *.vcxproj.filters
 *.cmake
+projectc
+config.mk
 CMakeCache.txt
 CMakeFiles/
 cmake_install.cmake

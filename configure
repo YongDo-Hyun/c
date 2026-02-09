@@ -1,0 +1,23 @@
+#!/bin/sh
+
+echo "Configuring project..."
+
+# compiler kontrolü
+if command -v cc >/dev/null 2>&1; then
+    CC=cc
+else
+    echo "No C compiler found"
+    exit 1
+fi
+
+# OS tespiti
+UNAME=$(uname)
+
+CFLAGS="-Wall -Wextra -Wpedantic"
+
+echo "CC := $CC"        >  config.mk
+echo "CFLAGS := $CFLAGS" >> config.mk
+echo "UNAME := $UNAME"   >> config.mk
+
+echo "Configuration complete."
+
