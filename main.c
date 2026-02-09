@@ -33,12 +33,27 @@
 
 void printProjectC(){
     char cLetter = 'C';
-    int cNumber = 14;
-    printf("Hello, this is Project C!\n%d%s", cNumber, "\n");
+    int cNumber = 14, uNumber;
+    printf("Hello, this is Project C!\n%d\n", cNumber);
+    printf("Please enter a number: ");
+    scanf("%d", &uNumber);
+    printf("\nYour number is \"%d\"\n", uNumber);
     printf("This Program is free software!\n");
+    printf("This work licensed under Project Tick License\n");
+}
+
+void findCircle(){
+    float uRadius;
+    double cArea;
+    printf("Please enter radius to find cicle area: ");
+    scanf("%f", &uRadius);
+    cArea = uRadius * uRadius * 3.14;
+    printf("Your circle area is \"%lf\"\n", cArea);
 }
 
 int main(){
     printProjectC();
+    findCircle();
     return 0;
 }
+
